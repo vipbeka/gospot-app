@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "GoSpot",
+    "slug": "gospot",
+    "scheme": "gospot",
+    "orientation": "portrait",
+    "icon": "./assets/brand/app-icon-ios-1024.png",
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/brand/app-icon-android-foreground-432.png",
+        "backgroundColor": "#35103F"
+      }
+    },
+    "plugins": [
+      "./plugins/launch-screen.js"
+    ]
+  }
+}
